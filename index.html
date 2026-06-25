@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavin Kumar | Personal Portfolio</title>
+    <meta name="description" content="Portfolio of Pavin Kumar - Computer Science Student and Web Developer.">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Pavin<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content container reveal">
+            <h4>Hello, I'm</h4>
+            <h1>PavinKumar B</h1>
+            <h3 class="typing-text">I'm a <span id="typing"></span><span class="cursor">|</span></h3>
+            <p>Passionate about building modern web applications, learning new technologies, and solving complex
+                problems.</p>
+            <div class="btn-group">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+            <div class="social-icons">
+                <a href="https://github.com/BKpavin" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/pavin-kumar-ab622b386?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="home-img reveal">
+            <div class="blob"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title reveal">About <span>Me</span></h2>
+            <div class="about-content">
+                <div class="about-img reveal">
+                    <img src="profile-pic.jpeg" alt="Pavin Kumar Profile Image" id="profile-img">
+                </div>
+                <div class="about-text reveal">
+                    <h3>Computer Science Student & Web Developer</h3>
+                    <p>Hello! I am Pavin Kumar, an aspiring Computer Science Student with a strong foundation in Web
+                        Development. I have a profound interest in programming, technology, and continuously learning
+                        new skills.</p>
+                    <p>My journey in the tech world has been driven by curiosity and a desire to build solutions that
+                        make a difference. I enjoy working on modern web technologies and I am always looking for
+                        opportunities to challenge myself and grow professionally.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="title">Name:</span>
+                            <span class="value">PavinKumar B</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="title">Email:</span>
+                            <span class="value">pavinkumar06062008@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="title">Phone:</span>
+                            <span class="value">+91 8489185645</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary mt-2">Let's Talk</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title reveal">My <span>Skills</span></h2>
+            <div class="skills-grid reveal">
+                <div class="skill-card">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <h3>HTML5</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt skill-icon"></i>
+                    <h3>CSS3</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js skill-icon"></i>
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-mobile-alt skill-icon"></i>
+                    <h3>Responsive Design</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python skill-icon"></i>
+                    <h3>Basic Python</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-brain skill-icon"></i>
+                    <h3>Problem Solving</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-microsoft skill-icon"></i>
+                    <h3>MS Office</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title reveal">My <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="Graphic-Design-Portfolio-Examples.webp" alt="Personal Portfolio Website">
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A modern, responsive personal portfolio built with HTML, CSS, and JavaScript featuring dark
+                            mode and smooth animations.</p>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="smart study planner.png" alt="Smart Study Planner">
+                    </div>
+                    <div class="project-info">
+                        <h3>Smart Study Planner</h3>
+                        <p>An application to help students organize their study schedules, track progress, and manage
+                            tasks efficiently.</p>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title reveal">My <span>Education</span></h2>
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Diploma/College Education</h3>
+                        <span class="date">2023 - Present</span>
+                        <p>Currently pursuing a degree in Computer Science, focusing on software engineering principles,
+                            algorithms, and web technologies.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Web Development Learning Journey</h3>
+                        <span class="date">2022 - Present</span>
+                        <p>Continuous self-learning path mastering HTML, CSS, JavaScript, and modern frameworks through
+                            hands-on projects.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Relevant Certifications</h3>
+                        <span class="date">2024</span>
+                        <p>Completed various online courses on responsive web design, programming fundamentals, and
+                            problem-solving.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Contact <span>Me</span></h2>
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <h3>Get In Touch</h3>
+                    <p>If you have any questions or just want to say hi, feel free to drop a message!</p>
+                    <div class="info-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <h4>Name</h4>
+                            <p>PavinKumar B</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:pavinkumar06062008@gmail.com">pavinkumar06062008@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 8489185645</p>
+                        </div>
+                    </div>
+                    <div class="social-icons">
+                        <a href="https://github.com/BKpavin" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/pavin-kumar-ab622b386?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>Copyright &copy; 2026 Pavin Kumar. All Rights Reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/BKpavin" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/pavin-kumar-ab622b386?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
